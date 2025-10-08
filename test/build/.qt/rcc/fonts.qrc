@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="font/*">C:/Users/ksaya/Documents/DGIST/personal/QT/test/font/*</file>
+  </qresource>
+</RCC>
+

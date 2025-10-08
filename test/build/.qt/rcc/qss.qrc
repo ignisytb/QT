@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="style/*">C:/Users/ksaya/Documents/DGIST/personal/QT/test/style/*</file>
+  </qresource>
+</RCC>
+

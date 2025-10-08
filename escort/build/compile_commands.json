@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\ESCORT_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\build\\ESCORT_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build/ESCORT_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/ESCORT.dir/ESCORT_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\Canvas.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\Canvas.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/Canvas.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/Canvas.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\MainWindow.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\MainWindow.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/MainWindow.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\main.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\main.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/main.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\sprite\\Character.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\sprite\\Character.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/sprite/Character.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/sprite/Character.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\sprite\\Playable.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\sprite\\Playable.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/sprite/Playable.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/sprite/Playable.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\sprite\\RigidSprite.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\sprite\\RigidSprite.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/sprite/RigidSprite.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/sprite/RigidSprite.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ESCORT.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ESCORT.dir\\src\\sprite\\Sprite.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\escort\\src\\sprite\\Sprite.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/escort/src/sprite/Sprite.cpp",
+  "output": "CMakeFiles/ESCORT.dir/src/sprite/Sprite.cpp.obj"
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\test_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\build\\test_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/test_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/test.dir/test_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\Canvas.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\Canvas.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/Canvas.cpp",
+  "output": "CMakeFiles/test.dir/src/Canvas.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\Draw.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\Draw.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/Draw.cpp",
+  "output": "CMakeFiles/test.dir/src/Draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\MainWindow.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\MainWindow.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/MainWindow.cpp",
+  "output": "CMakeFiles/test.dir/src/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\Monster.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\Monster.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/Monster.cpp",
+  "output": "CMakeFiles/test.dir/src/Monster.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\Sprite.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\Sprite.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/Sprite.cpp",
+  "output": "CMakeFiles/test.dir/src/Sprite.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\src\\main.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\src\\main.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/src/main.cpp",
+  "output": "CMakeFiles/test.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/test.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test.dir\\build\\.qt\\rcc\\qrc_app_res.cpp.obj -c C:\\Users\\ksaya\\Documents\\DGIST\\personal\\QT\\test\\build\\.qt\\rcc\\qrc_app_res.cpp",
+  "file": "C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/.qt/rcc/qrc_app_res.cpp",
+  "output": "CMakeFiles/test.dir/build/.qt/rcc/qrc_app_res.cpp.obj"
+}
+]

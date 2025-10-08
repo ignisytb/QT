@@ -1,0 +1,32 @@
+{
+  // 빌드 폴더 고정
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+
+  // MinGW 제너레이터 사용
+  "cmake.generator": "MinGW Makefiles",
+
+  // Qt 경로 알려주기 (버전에 맞게 수정)
+  "cmake.configureArgs": [
+    "-DCMAKE_PREFIX_PATH=C:/Qt/6.9.3/mingw_64",
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+  ],
+
+  // IntelliSense가 실제 컴파일 옵션을 따르도록
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+  "C_Cpp.default.compilerPath": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+  "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+  "files.associations": {
+    "*.embeddedhtml": "html",
+    "new": "cpp",
+    "qvboxlayout": "cpp",
+    "array": "cpp",
+    "string_view": "cpp",
+    "initializer_list": "cpp",
+    "ranges": "cpp",
+    "span": "cpp",
+    "qwidget": "cpp",
+    "qelapsedtimer": "cpp",
+    "ostream": "cpp",
+    "numbers": "cpp"
+  }
+}

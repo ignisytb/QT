@@ -1,0 +1,6 @@
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/test.dir
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/test_other_files.dir
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/edit_cache.dir
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/rebuild_cache.dir
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/test_autogen_timestamp_deps.dir
+C:/Users/ksaya/Documents/DGIST/personal/QT/test/build/CMakeFiles/test_autogen.dir

@@ -1,0 +1,30 @@
+file(GLOB_RECURSE STYLE_RES CONFIGURE_DEPENDS
+     "${CMAKE_CURRENT_SOURCE_DIR}/style/*")
+file(GLOB_RECURSE FONT_RES  CONFIGURE_DEPENDS
+     "${CMAKE_CURRENT_SOURCE_DIR}/font/*")
+file(GLOB_RECURSE SRC  CONFIGURE_DEPENDS
+     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp"
+     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.h"
+     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.ui")
+
+cmake_minimum_required(VERSION 3.21)
+project(test LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+
+add_executable(${PROJECT_NAME} WIN32
+    ${SRC}
+)
+
+qt_add_resources(${PROJECT_NAME} app_res
+    PREFIX "/"
+    BASE "${CMAKE_CURRENT_SOURCE_DIR}"
+    FILES ${STYLE_RES} ${FONT_RES}
+)
+
+target_link_libraries(${PROJECT_NAME} PRIVATE Qt6::Widgets)

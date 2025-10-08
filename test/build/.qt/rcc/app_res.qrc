@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="style/main.qss">C:/Users/ksaya/Documents/DGIST/personal/QT/test/style/main.qss</file>
+    <file alias="font/COOKIERUN-BLACK.TTF">C:/Users/ksaya/Documents/DGIST/personal/QT/test/font/COOKIERUN-BLACK.TTF</file>
+    <file alias="font/COOKIERUN-BOLD.TTF">C:/Users/ksaya/Documents/DGIST/personal/QT/test/font/COOKIERUN-BOLD.TTF</file>
+    <file alias="font/COOKIERUN-REGULAR.TTF">C:/Users/ksaya/Documents/DGIST/personal/QT/test/font/COOKIERUN-REGULAR.TTF</file>
+  </qresource>
+</RCC>
+
